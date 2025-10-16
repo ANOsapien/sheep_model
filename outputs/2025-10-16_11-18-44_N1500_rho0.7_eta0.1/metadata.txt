@@ -1,0 +1,10 @@
+Simulation Metadata
+===================
+Date & Time : 2025-10-16 11:18:44
+N           : 1500
+rho         : 0.7
+eta         : 0.1
+L           : 46.291
+Frames      : 250
+Interval(ms): 0.5
+FPS         : 30
